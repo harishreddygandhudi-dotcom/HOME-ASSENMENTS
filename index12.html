@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Cart - Experiment 12</title>
+    <link rel="stylesheet" href="style12.css">
+</head>
+<body class="light-theme">
+    <header>
+        <div class="header-content">
+            <h1>🛒 SmartCart Pro</h1>
+            <div class="theme-toggle">
+                <button id="themeBtn" aria-label="Toggle theme">🌙</button>
+            </div>
+        </div>
+        <p>Your shopping cart with smart theming & persistence</p>
+    </header>
+
+    <main>
+        <!-- Products Section -->
+        <section class="products-section">
+            <h2>Featured Products</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be populated by JS -->
+            </div>
+        </section>
+
+        <!-- Cart Section -->
+        <section class="cart-section">
+            <div class="cart-header">
+                <h2>🛍️ Shopping Cart</h2>
+                <div class="cart-stats">
+                    <span id="cartCount">0 items</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <p>Your cart is empty 😢</p>
+                    <small>Add products to get started!</small>
+                </div>
+            </div>
+            <div class="cart-actions">
+                <button id="clearCart" class="btn-secondary">Clear Cart</button>
+                <button id="checkoutBtn" class="btn-primary">Proceed to Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Notifications -->
+    <div class="notification hidden" id="notification">
+        <span id="notificationText"></span>
+        <button id="closeNotification">&times;</button>
+    </div>
+
+    <script type="module" src="ecommerce-app.js"></script>
+</body>
+</html>
